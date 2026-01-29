@@ -1,0 +1,16 @@
+{
+    "name": "crossmint-test",
+    "version": "1.0.0",
+    "description": "TypeScript project with npm scripts for running .ts files",
+    "type": "module",
+    "scripts": {
+      "phase-1": "tsx src/phase-1.ts",
+      "phase-2": "tsx src/phase-2.ts"
+    },
+    "devDependencies": {
+      "@types/node": "^25.1.0",
+      "dotenv": "^16.4.5",
+      "tsx": "^4.19.0",
+      "typescript": "^5.6.0"
+    }
+  }
